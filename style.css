@@ -1,0 +1,130 @@
+#parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: mediumaquamarine;
+}
+body{
+    font-family: calibri;
+}
+#divform{
+    position: absolute;
+    height: 78%;
+    width: 35%;
+    margin: 7%;
+    justify-self: center;
+    background-color: whitesmoke;
+    border-radius: 5px;
+}
+#firstlast{
+    display: flex;
+    gap: 20px;
+}
+#name1{
+    display: flex;
+    flex-direction: column;
+}
+#name2{
+    display: flex;
+    flex-direction: column;
+}
+form{
+    position: absolute;
+    margin: 5%;
+}
+#contact{
+    font-size: 1.2em;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.7);
+}
+#first{
+    font-size: 0.7em;
+}
+#last{
+    font-size: 0.7em;
+}
+#emailadd{
+    font-size: 0.7em;
+}
+#query{
+    font-size: 0.7em;
+}
+#msg{
+    font-size: 0.7em;
+}
+#con{
+    font-size: 0.7em;
+}
+#firstname{
+    padding: 7px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline: none;
+}
+#lastname{
+    padding: 7px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline: none;
+    width: 200px;
+}
+#email{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline: none;
+    width: 400px;
+}
+#radio{
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline: none;
+    padding: 6px;
+    font-size: 0.7em;
+    text-align: center;
+    width: 150px;
+    background-color: white;
+}
+#radio2{
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline: none;
+    padding: 6px;
+    font-size: 0.7em;
+    text-align: center;
+    width: 150px;
+    background-color: white;
+}
+#message{
+    padding: 20px;
+    width: 385px;
+    outline: none;
+}
+button{
+    width: 430px;
+    padding: 13px;
+    color: white;
+    border: 0;
+    outline: none;
+    border-radius: 5px;
+    background-color: rgb(20, 59, 20);
+}
+#error{
+    font-size: 0.5em;
+    color: red;
+}
+#error2{
+    font-size: 0.5em;
+    color: red;
+}
+#error3{
+    font-size: 0.5em;
+    color: red;
+}
+#error4{
+    font-size: 0.5em;
+    color: black;
+}
+

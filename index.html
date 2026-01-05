@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT FORM</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <div id="parent">
+
+        <div id="divform">     
+
+            <form action="" method="post" onsubmit="return myform()">
+
+                <label for="" id="contact">Contact Us</label> <br><br>
+
+                <div id="firstlast">
+
+                    <div id="name1">
+                <label for="" id="first">First Name *</label>
+                <input type="text" id="firstname"> 
+                <span id="error"></span>
+
+                    </div>
+
+                    <div id="name2">
+
+                <label for="" id="last">Last Name *</label>
+                <input type="text" id="lastname">
+                <span id="error2"></span> <br>
+
+                    </div>
+
+                </div> 
+
+                <label for="" id="emailadd">Email Address *</label> <br>
+                <input type="email" id="email">
+                <span id="error3"></span> <br><br>
+
+                <label for="" id="query">Query Type *</label> <br>
+               
+                <div id="firstlast">
+
+                     <div id="radio">
+
+                    <label>
+                        <input type="radio" name="general" id="general" required> General Enquiry
+                    </label>
+
+                </div>
+
+                <div id="radio2">
+
+                    <label>
+                        <input type="radio" name="general" id="support" required> Support Request
+                    </label> 
+
+                </div>
+
+                </div> <br>
+
+                <label id="msg">Message *</label> <br>
+                <textarea name="message" id="message"></textarea>
+                <span id="error4"></span> <br><br>
+
+                <input type="checkbox" id="check" required>
+                <label for="" id="con">I consent to being contacted by the team*</label> <br><br>
+
+                <button type="submit">Submit</button>
+
+
+            </form>
+
+        </div>
+
+    </div>
+    
+</body>
+</html>
